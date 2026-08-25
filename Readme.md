@@ -1,5 +1,6 @@
 
-# ledger-vault 💸
+<h1 align="center">💸 Ledger Vault</h1>
+
 
 <p align="center">
 	<a href="https://ledger-vault.onrender.com/" target="_blank">
